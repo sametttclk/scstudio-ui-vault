@@ -39,7 +39,7 @@
 
   /* Typography */
   --ds-font-display: "Instrument Serif", Georgia, serif;
-  --ds-font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --ds-font-sans: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
   --ds-font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
 
   /* Geometry & Elevation (Refined Architectural Softness) */

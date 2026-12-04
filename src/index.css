@@ -17,18 +17,18 @@ body {
   min-height: 100%;
   background-color: var(--ds-bg, #FBFBF9);
   color: var(--ds-text, #1D1D1F);
-  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Inter", sans-serif;
+  font-family: "Inter", system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   text-rendering: optimizeLegibility;
 }
 
 .font-display {
-  font-family: var(--ds-font-display, -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", sans-serif);
+  font-family: var(--ds-font-display, "Inter", system-ui, sans-serif);
 }
 
 .font-sans-ds {
-  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", var(--ds-font-sans, sans-serif);
+  font-family: "Inter", var(--ds-font-sans, system-ui, sans-serif);
 }
 
 .font-mono-ds {
@@ -36,12 +36,12 @@ body {
   font-variant-numeric: tabular-nums;
 }
 
-.apple-headline {
+.display-headline {
   letter-spacing: -0.038em;
   line-height: 1.04;
 }
 
-.apple-subhead {
+.display-subhead {
   letter-spacing: -0.015em;
   line-height: 1.38;
 }

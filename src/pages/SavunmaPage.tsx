@@ -61,24 +61,24 @@ export const SavunmaPage: React.FC = () => {
 
   return (
     <div className="max-w-[1200px] mx-auto px-5 pt-14 md:pt-20 pb-8 space-y-12">
-      {/* Apple Watch Ultra / Mac Pro Dark Titanium Hero */}
+      {/* Titanium Dark Telemetry Hero */}
       <section className="text-center max-w-3xl mx-auto space-y-5">
         <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#E58517]/15 text-[#E58517] text-[12px] font-medium">
           <Radio className="w-3.5 h-3.5" strokeWidth={1.75} />
           <span>AEGIS C4ISR · Titanium Telemetry</span>
         </div>
 
-        <h1 className="font-display text-[48px] sm:text-[64px] md:text-[72px] apple-headline text-[#F5F5F7] font-semibold">
+        <h1 className="font-display text-[48px] sm:text-[64px] md:text-[72px] display-headline text-[#F5F5F7] font-semibold">
           Milisaniye hassasiyetinde{' '}
           <span className="text-[#E58517]">komuta.</span>
         </h1>
 
-        <p className="text-[18px] sm:text-[21px] apple-subhead text-[#A1A1A6] max-w-2xl mx-auto">
+        <p className="text-[18px] sm:text-[21px] display-subhead text-[#A1A1A6] max-w-2xl mx-auto">
           Sıfır gürültülü koyu titanyum çalışma alanı. Gerçek zamanlı radar izi,
           mikron düzeyinde CAD tolerans doğrulaması ve anlık donanım kilidi.
         </p>
 
-        {/* Floating Apple Mode Pill Switcher */}
+        {/* Floating Mode Pill Switcher */}
         <div className="pt-2 flex justify-center">
           <div className="inline-flex items-center gap-1 p-1 rounded-full bg-[#1C1C1F] border border-white/[0.08]">
             <button
@@ -213,7 +213,7 @@ export const SavunmaPage: React.FC = () => {
           </div>
         </div>
 
-        {/* Apple Hardware Switches Bento */}
+        {/* Hardware Switches Bento */}
         <div className="lg:col-span-4 rounded-[28px] bg-[#141416] border border-white/[0.08] p-7 space-y-5">
           <div className="flex items-center justify-between">
             <span className="text-[12px] font-medium text-[#A1A1A6]">Donanım Kontrolleri</span>

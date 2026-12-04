@@ -5,7 +5,7 @@
 
 :root[data-theme="savunma"],
 .theme-savunma {
-  /* Color Palette — Apple Pro Titanium Dark */
+  /* Color Palette — Titanium Dark Telemetry */
   --ds-bg: #000000;
   --ds-surface: #141416;
   --ds-surface-elevated: #1C1C1F;
@@ -41,7 +41,7 @@
 
   /* Typography */
   --ds-font-display: "Space Grotesk", sans-serif;
-  --ds-font-sans: "Space Grotesk", -apple-system, sans-serif;
+  --ds-font-sans: "Space Grotesk", "Inter", system-ui, sans-serif;
   --ds-font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
 
   /* Geometry — Modern Tactical Chamfered Precision */

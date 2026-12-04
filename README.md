@@ -16,7 +16,7 @@ Gelecekteki web projelerinde referans şablon ve taşınabilir **Design Tokens**
 
 Modern yapay zeka kodlama ajanlarının (**Antigravity**, **Claude Code**, **OpenCode**, **Cursor**) varsayılan olarak ürettiği tekdüze *"generic SaaS / AI dashboard"* estetiğini (soğuk gri/mor neon gradyanlar, ağır `shadow-lg` kart yığınları, kutu içine hapsedilmiş CRUD tabloları) kırmak amacıyla üç temel mühendislik ilkesi üzerine kurulmuştur:
 
-1. **Bento Yüzey Hiyerarşisi (Surface-First Depth):** Görsel derinlik ağır gölgeler veya gürültülü çerçeveler yerine; yüzey tonu geçişleri (`surface shifts`), `24px–28px` Apple-grade **Bento Grid** modülleri, sıkı takip aralıklı (`tracking-[-0.038em]`) display tipografi ve ferah negatif alan (whitespace) disipliniyle sağlanır.
+1. **Bento Yüzey Hiyerarşisi (Surface-First Depth):** Görsel derinlik ağır gölgeler veya gürültülü çerçeveler yerine; yüzey tonu geçişleri (`surface shifts`), `24px–28px` **Architectural Bento Grid** modülleri, sıkı takip aralıklı (`tracking-[-0.038em]`) display tipografi ve ferah negatif alan (whitespace) disipliniyle sağlanır.
 2. **Sektörel Kimlik İzolasyonu (`[data-theme]` Scoped Tokens):** Her tasarım sistemi yalnızca renk değiştiren bir tema değil; kendi **CSS Custom Properties** (`--ds-*`) paleti, tipografi eşleşmesi, etkileşim bileşenleri ve bilgi mimarisiyle izole edilmiş bağımsız bir görsel dildir.
 3. **Single Source of Truth (`?raw` Doküman & Token Aktarımı):** Kök dizindeki `/design-systems/` altında yer alan taşınabilir `.md` tasarım şartnameleri ve `.css` token dosyaları, `src/themes/registry.ts` üzerinden Vite `?raw` import mekanizmasıyla doğrudan uygulamaya bağlanır. Üst bardaki **Kuralları Kopyala** menüsü her zaman diskteki gerçek dosyaların birebir kopyasını üretir.
 
@@ -26,17 +26,17 @@ Modern yapay zeka kodlama ajanlarının (**Antigravity**, **Claude Code**, **Ope
 
 | Kod & Konsept | Tasarım Atmosferi | Renk Paleti (Hex) | Font Eşleşmesi | Taşınabilir Dosyalar |
 | :--- | :--- | :--- | :--- | :--- |
-| **01 Kurumsal (Editorial)** | Swiss tasarım disiplini & Apple Newsroom editoryal mimari ışık estetiği | Zemin `#F8F7F4` · Taş `#EFECE6` · Metin `#1C1B18` · Petrol `#1B4D3E` · Çizgi `#DCD8D0` | `Instrument Serif` + `SF Pro / Inter` + `JetBrains Mono` | `design-systems/01-kurumsal-editorial.md`<br>`design-systems/kurumsal.css` |
-| **02 Savunma Sanayi (Tactical)** | Apple Pro Titanium Dark, C4ISR komuta telemetrisi & CAD tolerans tezgahı | Zemin `#000000` · Panel `#141416` · Yüzey `#1C1C1F` · Amber `#E58517` · Sinyal `#2DD4BF` | `Space Grotesk` + `JetBrains Mono` (`tabular-nums`) | `design-systems/02-savunma-taktik.md`<br>`design-systems/savunma.css` |
-| **03 Ekonomi & Finans (Terminal)** | Apple Stocks + TradingView Pro akıcı piyasa çalışma alanı & OHLC mum grafiği | Kanal `#F5F5F7` · Panel `#FFFFFF` · Mürekkep `#1D1D1F` · Alış `#089981` · Satış `#F23645` · Vurgu `#0071E3` | `SF Pro / Inter` + `IBM Plex Mono` (`tabular-nums`) | `design-systems/03-ekonomi-terminal.md`<br>`design-systems/ekonomi.css` |
-| **04 Sağlık & Klinik (Biometric)** | Apple Health ilhamlı dingin porselen biyometrik izlem & laboratuvar referans bantları | Zemin `#F6F9F8` · Aktif `#FFFFFF` · Arduvaz `#1E293B` · Adaçayı `#0F766E` · Mercan `#E11D48` | `SF Pro / Inter` + `JetBrains Mono` (`tabular-nums`) | `design-systems/04-saglik-klinik.md`<br>`design-systems/saglik.css` |
+| **01 Kurumsal (Editorial)** | Swiss tasarım disiplini & **Editorial Light** mimari ışık estetiği | Zemin `#F8F7F4` · Taş `#EFECE6` · Metin `#1C1B18` · Petrol `#1B4D3E` · Çizgi `#DCD8D0` | `Instrument Serif` + `Inter` + `JetBrains Mono` | `design-systems/01-kurumsal-editorial.md`<br>`design-systems/kurumsal.css` |
+| **02 Savunma Sanayi (Tactical)** | **Titanium Dark Telemetry**, C4ISR komuta telemetrisi & CAD tolerans tezgahı | Zemin `#000000` · Panel `#141416` · Yüzey `#1C1C1F` · Amber `#E58517` · Sinyal `#2DD4BF` | `Space Grotesk` + `JetBrains Mono` (`tabular-nums`) | `design-systems/02-savunma-taktik.md`<br>`design-systems/savunma.css` |
+| **03 Ekonomi & Finans (Terminal)** | **Quantitative Terminal** akıcı piyasa çalışma alanı & OHLC mum grafiği | Kanal `#F5F5F7` · Panel `#FFFFFF` · Mürekkep `#1D1D1F` · Alış `#089981` · Satış `#F23645` · Vurgu `#0071E3` | `Inter` + `IBM Plex Mono` (`tabular-nums`) | `design-systems/03-ekonomi-terminal.md`<br>`design-systems/ekonomi.css` |
+| **04 Sağlık & Klinik (Biometric)** | **Biometric Clinical** dingin porselen izlem & laboratuvar referans bantları | Zemin `#F6F9F8` · Aktif `#FFFFFF` · Arduvaz `#1E293B` · Adaçayı `#0F766E` · Mercan `#E11D48` | `Inter` + `JetBrains Mono` (`tabular-nums`) | `design-systems/04-saglik-klinik.md`<br>`design-systems/saglik.css` |
 
 ## 🖼️ Canlı Konsept Önizlemeleri (Showcase Previews)
 
 | **01 · Kurumsal (Editorial & Architectural)** | **02 · Savunma Sanayi (Tactical & CAD)** |
 | :---: | :---: |
 | ![Kurumsal Editorial](docs/screenshots/01-kurumsal.png) | ![Savunma Taktik](docs/screenshots/02-savunma.png) |
-| **03 · Ekonomi & Finans (TradingView Pro)** | **04 · Sağlık & Klinik (Biometric Calm)** |
+| **03 · Ekonomi & Finans (Quantitative Terminal)** | **04 · Sağlık & Klinik (Biometric Calm)** |
 | ![Ekonomi Terminal](docs/screenshots/03-ekonomi.png) | ![Sağlık Klinik](docs/screenshots/04-saglik.png) |
 
 ---
@@ -81,7 +81,7 @@ scstudio-ui-vault/
 ├── package.json
 ├── package-lock.json
 ├── tsconfig.json
-├── vite.config.ts                      # base: './' ve @design-systems alias yapılandırması
+├── vite.config.ts                      # base: '/scstudio-ui-vault/' ve @design-systems alias yapılandırması
 └── README.md
 ```
 
@@ -150,10 +150,9 @@ ağır gölgeleri ve genel amaçlı SaaS kart şablonlarını kullanma.
 
 ---
 
-## Geliştirici
+## 👤 Geliştirici
 
-**Samet Çolak** — Yazılım Mühendisi
-
-- **Portfolio:** [https://sametttclk.github.io/sametcolak.github.io/](https://sametttclk.github.io/sametcolak.github.io/)
-- **Linktree:** [https://sametttclk.github.io/linktree/](https://sametttclk.github.io/linktree/)
-- **GitHub:** [https://github.com/sametttclk](https://github.com/sametttclk)
+**Samet Çolak** — Yazılım Mühendisi  
+- Portfolio: [sametttclk.github.io](https://sametttclk.github.io/)  
+- Linktree: [sametttclk.github.io/linktree](https://sametttclk.github.io/linktree/)  
+- GitHub: [@sametttclk](https://github.com/sametttclk)

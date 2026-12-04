@@ -53,25 +53,25 @@ export const SaglikPage: React.FC = () => {
 
   return (
     <div className="max-w-[1200px] mx-auto px-5 pt-14 md:pt-20 pb-8 space-y-12">
-      {/* Apple Health Hero */}
+      {/* Biometric Clinical Hero */}
       <section className="text-center max-w-3xl mx-auto space-y-5">
         <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[var(--ds-accent-subtle)] text-[var(--ds-accent)] text-[12px] font-medium">
           <HeartPulse className="w-3.5 h-3.5" strokeWidth={1.75} />
           <span>Denek #TR-4092 · Ayşe Yılmaz · Protokol BIO-K14</span>
         </div>
 
-        <h1 className="text-[46px] sm:text-[62px] md:text-[70px] apple-headline font-semibold text-[var(--ds-text)]">
+        <h1 className="text-[46px] sm:text-[62px] md:text-[70px] display-headline font-semibold text-[var(--ds-text)]">
           Biyometrik netlik.{' '}
           <span className="text-[var(--ds-accent)]">Klinik dinginlik.</span>
         </h1>
 
-        <p className="text-[18px] sm:text-[21px] apple-subhead text-[var(--ds-text-secondary)] max-w-2xl mx-auto">
+        <p className="text-[18px] sm:text-[21px] display-subhead text-[var(--ds-text-secondary)] max-w-2xl mx-auto">
           Vital ölçümler, laboratuvar referans bantları ve klinik protokol adımları
           göz yormayan porselen yüzeylerde tek bakışta okunur.
         </p>
       </section>
 
-      {/* Apple Health Vital Bento Strip */}
+      {/* Biometric Vital Bento Strip */}
       <section className="grid grid-cols-2 lg:grid-cols-4 gap-4">
         {[
           { label: 'İstirahat Nabzı', value: '68', unit: 'bpm', note: 'Normal sinüs ritmi', color: 'text-[#E11D48]' },
@@ -99,7 +99,7 @@ export const SaglikPage: React.FC = () => {
         ))}
       </section>
 
-      {/* Main Two-Column Apple Health Bento */}
+      {/* Main Two-Column Biometric Clinical Bento */}
       <section className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
         {/* Left 5 Cols: Interactive Clinical Protocol */}
         <div className="lg:col-span-5 bg-white rounded-[28px] p-7 border border-black/[0.04] space-y-5">
@@ -153,7 +153,7 @@ export const SaglikPage: React.FC = () => {
           </div>
         </div>
 
-        {/* Right 7 Cols: Apple Health Reference Range Capsules */}
+        {/* Right 7 Cols: Biometric Reference Range Capsules */}
         <div className="lg:col-span-7 bg-white rounded-[28px] p-7 border border-black/[0.04] space-y-6">
           <div className="flex flex-wrap items-center justify-between gap-3">
             <div>
@@ -237,7 +237,7 @@ export const SaglikPage: React.FC = () => {
                     </div>
                   </div>
 
-                  {/* Smooth Apple Health Capsule Range Track */}
+                  {/* Smooth Capsule Range Track */}
                   <svg viewBox="0 0 500 24" className="w-full h-6 overflow-visible">
                     <rect x="0" y="7" width="500" height="10" rx="5" fill="#E5ECEA" />
                     <rect

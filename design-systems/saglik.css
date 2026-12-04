@@ -38,8 +38,8 @@
   --ds-divider: #E2E8F0;
 
   /* Typography */
-  --ds-font-display: "Plus Jakarta Sans", -apple-system, sans-serif;
-  --ds-font-sans: "Plus Jakarta Sans", -apple-system, sans-serif;
+  --ds-font-display: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+  --ds-font-sans: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
   --ds-font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
 
   /* Geometry — Calm Clinical 10px–12px */

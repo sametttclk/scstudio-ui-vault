@@ -207,7 +207,7 @@ export const EkonomiPage: React.FC = () => {
 
   return (
     <div className="max-w-[1200px] mx-auto px-5 pt-12 md:pt-16 pb-8 space-y-10">
-      {/* Apple Stocks + TradingView Hero Header */}
+      {/* Quantitative Terminal Hero Header */}
       <section className="flex flex-col md:flex-row md:items-end justify-between gap-6">
         <div className="space-y-2">
           <div className="flex items-center gap-2 text-[13px] font-medium text-[var(--ds-text-muted)]">
@@ -216,7 +216,7 @@ export const EkonomiPage: React.FC = () => {
             <span>{selected.name}</span>
           </div>
           <div className="flex flex-wrap items-baseline gap-4">
-            <h1 className="text-[44px] sm:text-[58px] apple-headline font-semibold text-[var(--ds-text)]">
+            <h1 className="text-[44px] sm:text-[58px] display-headline font-semibold text-[var(--ds-text)]">
               {selected.bid.toFixed(decimals)}
             </h1>
             <span
@@ -232,7 +232,7 @@ export const EkonomiPage: React.FC = () => {
           </div>
         </div>
 
-        {/* Floating Apple Pill Controls */}
+        {/* Floating Pill Controls */}
         <div className="flex flex-wrap items-center gap-2.5">
           <div className="inline-flex items-center gap-0.5 p-1 rounded-full bg-black/[0.05]">
             {(['15D', '1S', '4S', '1G', '1H'] as Timeframe[]).map((tf) => (
@@ -280,7 +280,7 @@ export const EkonomiPage: React.FC = () => {
         </div>
       </section>
 
-      {/* Main TradingView Bento Canvas */}
+      {/* Main Quantitative Chart Bento Canvas */}
       <section className="bg-white rounded-[28px] p-5 sm:p-7 border border-black/[0.04] space-y-4">
         {/* Clean OHLC Readout Strip */}
         <div className="flex flex-wrap items-center justify-between gap-3 text-[12px]">
@@ -463,7 +463,7 @@ export const EkonomiPage: React.FC = () => {
         </svg>
       </section>
 
-      {/* Bottom Bento: Apple Stocks Watchlist (7 cols) + Sleek Order Ticket (5 cols) */}
+      {/* Bottom Bento: Watchlist (7 cols) + Order Ticket (5 cols) */}
       <section className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-stretch">
         {/* Watchlist Bento */}
         <div className="lg:col-span-7 bg-white rounded-[28px] p-6 sm:p-7 border border-black/[0.04] space-y-4">
@@ -524,7 +524,7 @@ export const EkonomiPage: React.FC = () => {
           </div>
         </div>
 
-        {/* Sleek Apple Order Ticket Bento */}
+        {/* Order Ticket Bento */}
         <div className="lg:col-span-5 bg-white rounded-[28px] p-6 sm:p-7 border border-black/[0.04] flex flex-col justify-between space-y-5">
           <div className="space-y-4">
             <div className="flex items-center justify-between">

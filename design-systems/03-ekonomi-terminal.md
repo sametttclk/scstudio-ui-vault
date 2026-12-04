@@ -1,6 +1,6 @@
-# Design System 03: EKONOMİ & FİNANS (TradingView Pro & Quantitative Terminal)
+# Design System 03: EKONOMİ & FİNANS (Quantitative Terminal)
 
-> **Karakter:** TradingView ve kurumsal hazine masası disiplininde akıcı, yüksek yoğunluklu finansal çalışma alanı. `#F0F3FA` kanal boşluklarıyla ayrılmış `8px` yumuşak köşeli beyaz paneller, mum/alan grafiği + sağ fiyat ekseni, interaktif izleme listesi ve hızlı emir bileti.
+> **Karakter:** Kurumsal hazine masası ve kantitatif analiz disiplininde akıcı, yüksek yoğunluklu finansal çalışma alanı. `#F5F5F7` kanal boşluklarıyla ayrılmış yumuşak köşeli beyaz paneller, mum/alan grafiği + sağ fiyat ekseni, interaktif izleme listesi ve hızlı emir bileti.
 
 ---
 
@@ -13,8 +13,8 @@
 | **İkincil Yüzey** | `--ds-surface` | `#F8F9FD` | Tablo başlıkları, segment anahtar zemini, özet satırları. |
 | **Ana Metin** | `--ds-text` | `#131722` | Yüksek kontrastlı mürekkep siyahı — semboller ve ana fiyatlar. |
 | **Aktif Vurgu** | `--ds-accent` | `#2962FF` | Aktif zaman dilimi, seçili enstrüman göstergesi ve focus halkası. |
-| **Yükseliş (Bull)** | `--ds-positive` | `#089981` | TradingView zümrüt yeşili — yükseliş mumları, pozitif değişim, alış. |
-| **Düşüş (Bear)** | `--ds-negative` | `#F23645` | TradingView mercan kırmızısı — düşüş mumları, negatif değişim, satış. |
+| **Yükseliş (Bull)** | `--ds-positive` | `#089981` | Zümrüt yeşili — yükseliş mumları, pozitif değişim, alış. |
+| **Düşüş (Bear)** | `--ds-negative` | `#F23645` | Mercan kırmızısı — düşüş mumları, negatif değişim, satış. |
 | **İnce Çizgi** | `--ds-border` | `#E0E3EB` | `1px solid` panel sınırları ve grafik eksen kılavuzları. |
 
 ---

@@ -71,7 +71,7 @@ export const KurumsalPage: React.FC = () => {
 
   return (
     <div className="max-w-[1200px] mx-auto px-5 pt-14 md:pt-20 pb-8 space-y-16">
-      {/* Apple Newsroom / Architectural Hero */}
+      {/* Editorial Light Architectural Hero */}
       <section className="text-center max-w-3xl mx-auto space-y-5">
         <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[var(--ds-accent-subtle)] text-[var(--ds-accent)] text-[12px] font-medium">
           <span>Kadim Mühendislik</span>
@@ -79,12 +79,12 @@ export const KurumsalPage: React.FC = () => {
           <span>Q4 2026 Yönetim Portföyü</span>
         </div>
 
-        <h1 className="font-display text-[48px] sm:text-[64px] md:text-[74px] apple-headline text-[var(--ds-text)] font-normal">
+        <h1 className="font-display text-[48px] sm:text-[64px] md:text-[74px] display-headline text-[var(--ds-text)] font-normal">
           Mimari disiplin.{' '}
           <span className="italic text-[var(--ds-accent)]">Stratejik</span> kesinlik.
         </h1>
 
-        <p className="text-[18px] sm:text-[21px] apple-subhead text-[var(--ds-text-secondary)] max-w-2xl mx-auto font-normal">
+        <p className="text-[18px] sm:text-[21px] display-subhead text-[var(--ds-text-secondary)] max-w-2xl mx-auto font-normal">
           Sermaye taahhütlerini, mühendislik ilerlemesini ve yönetim kurulu kararlarını
           gürültüsüz tek bir editoryal akışta birleştirin.
         </p>
@@ -108,7 +108,7 @@ export const KurumsalPage: React.FC = () => {
         </div>
       </section>
 
-      {/* Apple Bento Showcase Grid */}
+      {/* Architectural Bento Showcase Grid */}
       <section className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-stretch">
         {/* Left 7 Cols: Pure White Architectural Portfolio Bento */}
         <div className="lg:col-span-7 bg-[var(--ds-surface-elevated)] rounded-[28px] p-7 sm:p-8 border border-black/[0.05] flex flex-col justify-between space-y-6">

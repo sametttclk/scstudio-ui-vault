@@ -3,7 +3,7 @@ import { Check, Copy, ChevronDown } from 'lucide-react';
 import { ConceptId, DESIGN_SYSTEMS } from './registry';
 
 /* ============================================================================
-   APPLE-GRADE PILL COPY RULES & TOKENS BUTTON
+   ARCHITECTURAL PILL COPY RULES & TOKENS BUTTON
    ============================================================================ */
 export const CopyRulesButton: React.FC<{ concept: ConceptId; compact?: boolean }> = ({
   concept,

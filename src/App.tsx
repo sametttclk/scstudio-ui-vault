@@ -20,7 +20,7 @@ export const App: React.FC = () => {
       data-theme={activeConcept}
       className="min-h-screen flex flex-col bg-[var(--ds-bg)] text-[var(--ds-text)] font-sans-ds transition-colors duration-300"
     >
-      {/* Apple-Style Frosted Translucent Navigation Bar */}
+      {/* Frosted Translucent Navigation Bar */}
       <nav
         aria-label="Konsept Değiştirici"
         className={`sticky top-0 z-50 backdrop-blur-2xl saturate-180 border-b transition-colors duration-300 ${
@@ -41,7 +41,7 @@ export const App: React.FC = () => {
             </span>
           </div>
 
-          {/* Centered Apple Segmented Pill Switcher */}
+          {/* Centered Segmented Pill Switcher */}
           <div
             className={`flex items-center gap-0.5 p-1 rounded-full overflow-x-auto ${
               isDark ? 'bg-white/[0.08]' : 'bg-black/[0.05]'
@@ -85,7 +85,7 @@ export const App: React.FC = () => {
         {activeConcept === 'saglik' && <SaglikPage />}
       </main>
 
-      {/* Minimal Apple-Style Spec Footer */}
+      {/* Minimal Spec Footer */}
       <footer
         className={`mt-16 border-t ${
           isDark ? 'border-white/[0.08]' : 'border-black/[0.06]'

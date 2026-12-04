@@ -5,7 +5,7 @@
 
 :root[data-theme="ekonomi"],
 .theme-ekonomi {
-  /* Color Palette — Apple Stocks + TradingView Pro Light */
+  /* Color Palette — Quantitative Terminal Light */
   --ds-bg: #F5F5F7;
   --ds-surface: #EFEFF2;
   --ds-surface-elevated: #FFFFFF;
@@ -22,7 +22,7 @@
   --ds-accent-fg: #FFFFFF;
   --ds-accent-subtle: rgba(0, 113, 227, 0.10);
 
-  /* Market Direction & Risk Colors (TradingView Bull/Bear) */
+  /* Market Direction & Risk Colors (Bull/Bear) */
   --ds-positive: #089981;
   --ds-positive-bg: #E6F6F3;
   --ds-negative: #F23645;
@@ -40,11 +40,11 @@
   --ds-divider: #ECEFF6;
 
   /* Typography */
-  --ds-font-display: "IBM Plex Sans", -apple-system, sans-serif;
-  --ds-font-sans: "IBM Plex Sans", -apple-system, sans-serif;
+  --ds-font-display: "IBM Plex Sans", "Inter", system-ui, sans-serif;
+  --ds-font-sans: "IBM Plex Sans", "Inter", system-ui, sans-serif;
   --ds-font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
 
-  /* Geometry — TradingView Refined 6px–10px */
+  /* Geometry — Refined Quantitative Terminal */
   --ds-radius-xs: 4px;
   --ds-radius-sm: 6px;
   --ds-radius-md: 8px;
