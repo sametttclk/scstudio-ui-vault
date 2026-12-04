@@ -1,0 +1,59 @@
+/* ==========================================================================
+   DESIGN SYSTEM 03: EKONOMİ & FİNANS — High-Density Quantitative Terminal
+   Portable CSS Token Set (drop into any project and set data-theme="ekonomi")
+   ========================================================================== */
+
+:root[data-theme="ekonomi"],
+.theme-ekonomi {
+  /* Color Palette — Apple Stocks + TradingView Pro Light */
+  --ds-bg: #F5F5F7;
+  --ds-surface: #EFEFF2;
+  --ds-surface-elevated: #FFFFFF;
+  --ds-surface-hover: #E8E8ED;
+
+  /* Ink & Numeric Hierarchy */
+  --ds-text: #1D1D1F;
+  --ds-text-secondary: #515154;
+  --ds-text-muted: #86868B;
+
+  /* Brand & Financial Semantic Accents */
+  --ds-accent: #0071E3;
+  --ds-accent-hover: #0077ED;
+  --ds-accent-fg: #FFFFFF;
+  --ds-accent-subtle: rgba(0, 113, 227, 0.10);
+
+  /* Market Direction & Risk Colors (TradingView Bull/Bear) */
+  --ds-positive: #089981;
+  --ds-positive-bg: #E6F6F3;
+  --ds-negative: #F23645;
+  --ds-negative-bg: #FEECEE;
+  --ds-warning: #B45309;
+  --ds-warning-bg: #FEF3C7;
+  --ds-danger: #F23645;
+  --ds-danger-bg: #FEECEE;
+  --ds-info: #2962FF;
+  --ds-info-bg: #E3ECFF;
+
+  /* Hairlines & Pane Separators */
+  --ds-border: #E0E3EB;
+  --ds-border-strong: #C5CBD9;
+  --ds-divider: #ECEFF6;
+
+  /* Typography */
+  --ds-font-display: "IBM Plex Sans", -apple-system, sans-serif;
+  --ds-font-sans: "IBM Plex Sans", -apple-system, sans-serif;
+  --ds-font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Geometry — TradingView Refined 6px–10px */
+  --ds-radius-xs: 4px;
+  --ds-radius-sm: 6px;
+  --ds-radius-md: 8px;
+  --ds-radius-lg: 10px;
+  --ds-shadow-none: none;
+  --ds-shadow-subtle: none;
+
+  /* Spacing Rhythm — High-Density Terminal */
+  --ds-space-unit: 4px;
+  --ds-container-pad: 16px;
+  --ds-section-gap: 12px;
+}

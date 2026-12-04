@@ -1,0 +1,67 @@
+@import "tailwindcss";
+@import "../design-systems/kurumsal.css";
+@import "../design-systems/savunma.css";
+@import "../design-systems/ekonomi.css";
+@import "../design-systems/saglik.css";
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background-color: var(--ds-bg, #FBFBF9);
+  color: var(--ds-text, #1D1D1F);
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Inter", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+.font-display {
+  font-family: var(--ds-font-display, -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", sans-serif);
+}
+
+.font-sans-ds {
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", var(--ds-font-sans, sans-serif);
+}
+
+.font-mono-ds {
+  font-family: var(--ds-font-mono, "JetBrains Mono", monospace);
+  font-variant-numeric: tabular-nums;
+}
+
+.apple-headline {
+  letter-spacing: -0.038em;
+  line-height: 1.04;
+}
+
+.apple-subhead {
+  letter-spacing: -0.015em;
+  line-height: 1.38;
+}
+
+/* Subtle dot matrix for Savunma Dark Titanium viewport */
+.titanium-dots {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(128, 128, 134, 0.3);
+  border-radius: 999px;
+}

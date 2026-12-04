@@ -1,0 +1,57 @@
+/* ==========================================================================
+   DESIGN SYSTEM 01: KURUMSAL — Editorial & Architectural Light
+   Portable CSS Token Set (drop into any project and set data-theme="kurumsal")
+   ========================================================================== */
+
+:root[data-theme="kurumsal"],
+.theme-kurumsal {
+  /* Color Palette — Warm Architectural Neutrals */
+  --ds-bg: #F8F7F4;
+  --ds-surface: #EFECE6;
+  --ds-surface-elevated: #FFFFFF;
+  --ds-surface-hover: #E7E3DA;
+
+  /* Ink & Typography Colors */
+  --ds-text: #1C1B18;
+  --ds-text-secondary: #57534A;
+  --ds-text-muted: #78736A;
+
+  /* Brand & Semantic Accents */
+  --ds-accent: #1B4D3E;
+  --ds-accent-hover: #143B2F;
+  --ds-accent-fg: #F8F7F4;
+  --ds-accent-subtle: #E4ECE8;
+
+  /* Status Colors (Muted Editorial) */
+  --ds-positive: #1B4D3E;
+  --ds-positive-bg: #E4ECE8;
+  --ds-warning: #9A5B13;
+  --ds-warning-bg: #F5ECD9;
+  --ds-danger: #9B2C2C;
+  --ds-danger-bg: #F7E4E4;
+  --ds-info: #2B4C7E;
+  --ds-info-bg: #E6ECF5;
+
+  /* Borders & Hairlines */
+  --ds-border: #DCD8D0;
+  --ds-border-strong: #BDB7AC;
+  --ds-divider: #DCD8D0;
+
+  /* Typography */
+  --ds-font-display: "Instrument Serif", Georgia, serif;
+  --ds-font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --ds-font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Geometry & Elevation (Refined Architectural Softness) */
+  --ds-radius-xs: 4px;
+  --ds-radius-sm: 6px;
+  --ds-radius-md: 8px;
+  --ds-radius-lg: 10px;
+  --ds-shadow-none: none;
+  --ds-shadow-subtle: none;
+
+  /* Spacing Rhythm — Editorial Generous */
+  --ds-space-unit: 4px;
+  --ds-container-pad: 32px;
+  --ds-section-gap: 40px;
+}

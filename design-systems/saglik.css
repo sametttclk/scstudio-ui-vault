@@ -1,0 +1,57 @@
+/* ==========================================================================
+   DESIGN SYSTEM 04: SAĞLIK & KLİNİK — Biometric Calm & Precision Medical
+   Portable CSS Token Set (drop into any project and set data-theme="saglik")
+   ========================================================================== */
+
+:root[data-theme="saglik"],
+.theme-saglik {
+  /* Color Palette — Soft Porcelain & Clinical Calm */
+  --ds-bg: #F6F9F8;
+  --ds-surface: #EDF3F1;
+  --ds-surface-elevated: #FFFFFF;
+  --ds-surface-hover: #E6F0ED;
+
+  /* Ink & Clinical Readability */
+  --ds-text: #1E293B;
+  --ds-text-secondary: #475569;
+  --ds-text-muted: #64748B;
+
+  /* Primary Calming Sage / Ocean Teal */
+  --ds-accent: #0F766E;
+  --ds-accent-hover: #0D5F59;
+  --ds-accent-fg: #FFFFFF;
+  --ds-accent-subtle: #E6F4F1;
+
+  /* Biometric Status Spectrum */
+  --ds-positive: #0F766E;
+  --ds-positive-bg: #E6F4F1;
+  --ds-warning: #B45309;
+  --ds-warning-bg: #FEF6E7;
+  --ds-danger: #E11D48;
+  --ds-danger-bg: #FFF1F2;
+  --ds-info: #0369A1;
+  --ds-info-bg: #F0F9FF;
+
+  /* Whisper-Quiet Hairlines */
+  --ds-border: #E2E8F0;
+  --ds-border-strong: #CBD5E1;
+  --ds-divider: #E2E8F0;
+
+  /* Typography */
+  --ds-font-display: "Plus Jakarta Sans", -apple-system, sans-serif;
+  --ds-font-sans: "Plus Jakarta Sans", -apple-system, sans-serif;
+  --ds-font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Geometry — Calm Clinical 10px–12px */
+  --ds-radius-xs: 6px;
+  --ds-radius-sm: 8px;
+  --ds-radius-md: 10px;
+  --ds-radius-lg: 12px;
+  --ds-shadow-none: none;
+  --ds-shadow-subtle: 0 1px 2px rgba(15, 118, 110, 0.04);
+
+  /* Spacing Rhythm — Generous Clinical Whitespace */
+  --ds-space-unit: 4px;
+  --ds-container-pad: 28px;
+  --ds-section-gap: 28px;
+}

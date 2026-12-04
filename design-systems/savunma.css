@@ -1,0 +1,59 @@
+/* ==========================================================================
+   DESIGN SYSTEM 02: SAVUNMA SANAYİ — Tactical Telemetry & CAD Workbench
+   Portable CSS Token Set (drop into any project and set data-theme="savunma")
+   ========================================================================== */
+
+:root[data-theme="savunma"],
+.theme-savunma {
+  /* Color Palette — Apple Pro Titanium Dark */
+  --ds-bg: #000000;
+  --ds-surface: #141416;
+  --ds-surface-elevated: #1C1C1F;
+  --ds-surface-hover: #242428;
+
+  /* Ink & Telemetry Typography Colors */
+  --ds-text: #F5F5F7;
+  --ds-text-secondary: #A1A1A6;
+  --ds-text-muted: #6E6E73;
+
+  /* Tactical Signal Accents (No Hacker Green!) */
+  --ds-accent: #E58517;
+  --ds-accent-hover: #F29629;
+  --ds-accent-fg: #111315;
+  --ds-accent-subtle: rgba(229, 133, 23, 0.14);
+
+  /* Telemetry Status Indicators */
+  --ds-signal: #2DD4BF;
+  --ds-signal-bg: rgba(45, 212, 191, 0.12);
+  --ds-positive: #2DD4BF;
+  --ds-positive-bg: rgba(45, 212, 191, 0.12);
+  --ds-warning: #E58517;
+  --ds-warning-bg: rgba(229, 133, 23, 0.14);
+  --ds-danger: #EF4444;
+  --ds-danger-bg: rgba(239, 68, 68, 0.14);
+  --ds-info: #60A5FA;
+  --ds-info-bg: rgba(96, 165, 250, 0.12);
+
+  /* Technical Grid & Borders */
+  --ds-border: #262A30;
+  --ds-border-strong: #3B414A;
+  --ds-divider: #262A30;
+
+  /* Typography */
+  --ds-font-display: "Space Grotesk", sans-serif;
+  --ds-font-sans: "Space Grotesk", -apple-system, sans-serif;
+  --ds-font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Geometry — Modern Tactical Chamfered Precision */
+  --ds-radius-xs: 3px;
+  --ds-radius-sm: 4px;
+  --ds-radius-md: 6px;
+  --ds-radius-lg: 6px;
+  --ds-shadow-none: none;
+  --ds-shadow-subtle: none;
+
+  /* Spacing Rhythm — Workbench Precision */
+  --ds-space-unit: 4px;
+  --ds-container-pad: 16px;
+  --ds-section-gap: 16px;
+}
