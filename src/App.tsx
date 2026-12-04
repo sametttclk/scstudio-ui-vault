@@ -5,6 +5,7 @@ import { KurumsalPage } from './pages/KurumsalPage';
 import { SavunmaPage } from './pages/SavunmaPage';
 import { EkonomiPage } from './pages/EkonomiPage';
 import { SaglikPage } from './pages/SaglikPage';
+import { StudyoPage } from './pages/StudyoPage';
 
 export const App: React.FC = () => {
   const [activeConcept, setActiveConcept] = useState<ConceptId>('kurumsal');
@@ -83,11 +84,12 @@ export const App: React.FC = () => {
         {activeConcept === 'savunma' && <SavunmaPage />}
         {activeConcept === 'ekonomi' && <EkonomiPage />}
         {activeConcept === 'saglik' && <SaglikPage />}
+        {activeConcept === 'yorunge' && <StudyoPage />}
       </main>
 
       {/* Minimal Spec Footer */}
       <footer
-        className={`mt-16 border-t ${
+        className={`${activeConcept === 'yorunge' ? 'mt-0 bg-[#08090C] border-white/[0.08] text-[#94A3B8]' : 'mt-16'} border-t ${
           isDark ? 'border-white/[0.08]' : 'border-black/[0.06]'
         }`}
       >

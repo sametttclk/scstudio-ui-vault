@@ -1,0 +1,63 @@
+/* ==========================================================================
+   DESIGN SYSTEM 05: YÖRÜNGE — Scrollytelling Editorial (Dark -> Sand -> Dark)
+   Portable CSS Token Set (drop into any project and set data-theme="yorunge")
+   ========================================================================== */
+
+:root[data-theme="yorunge"],
+.theme-yorunge {
+  /* Color Palette — 3-Act Editorial Flow (Warm Parchment Core + Deep Space Acts) */
+  --ds-bg: #F4F0E8;
+  --ds-surface: #ECE6DA;
+  --ds-surface-elevated: #FAF7F2;
+  --ds-surface-hover: #E5DEC9;
+
+  /* Deep Space & Horizon Act Tokens */
+  --ds-space-bg: #08090C;
+  --ds-horizon-blue: #1E3A5F;
+  --ds-space-text: #F4F0E8;
+  --ds-space-muted: #94A3B8;
+
+  /* Ink & Parchment Typography Colors */
+  --ds-text: #161615;
+  --ds-text-secondary: #4E4B45;
+  --ds-text-muted: #78736A;
+
+  /* Editorial Accent — Deep Ink & Horizon Steel */
+  --ds-accent: #1E3A5F;
+  --ds-accent-hover: #162B47;
+  --ds-accent-fg: #F4F0E8;
+  --ds-accent-subtle: rgba(30, 58, 95, 0.10);
+
+  /* Semantic Status (Muted Editorial) */
+  --ds-positive: #1E3A5F;
+  --ds-positive-bg: rgba(30, 58, 95, 0.10);
+  --ds-warning: #8C5A1E;
+  --ds-warning-bg: rgba(140, 90, 30, 0.12);
+  --ds-danger: #9B2C2C;
+  --ds-danger-bg: rgba(155, 44, 44, 0.10);
+  --ds-info: #1E3A5F;
+  --ds-info-bg: rgba(30, 58, 95, 0.10);
+
+  /* Whisper Ink Hairlines */
+  --ds-border: rgba(22, 22, 21, 0.12);
+  --ds-border-strong: rgba(22, 22, 21, 0.28);
+  --ds-divider: rgba(22, 22, 21, 0.12);
+
+  /* Typography */
+  --ds-font-display: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+  --ds-font-serif: "Instrument Serif", Georgia, serif;
+  --ds-font-sans: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+  --ds-font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Geometry — Editorial Minimal */
+  --ds-radius-xs: 2px;
+  --ds-radius-sm: 4px;
+  --ds-radius-md: 12px;
+  --ds-radius-lg: 20px;
+  --ds-radius-pill: 9999px;
+
+  /* Spacing Rhythm — Long-Form Storytelling */
+  --ds-space-unit: 4px;
+  --ds-container-pad: 32px;
+  --ds-section-gap: 96px;
+}

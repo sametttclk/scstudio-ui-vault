@@ -5,14 +5,15 @@ import { ConceptId, DESIGN_SYSTEMS } from './registry';
 /* ============================================================================
    ARCHITECTURAL PILL COPY RULES & TOKENS BUTTON
    ============================================================================ */
-export const CopyRulesButton: React.FC<{ concept: ConceptId; compact?: boolean }> = ({
-  concept,
-  compact = false,
-}) => {
+export const CopyRulesButton: React.FC<{
+  concept: ConceptId;
+  compact?: boolean;
+  forceDark?: boolean;
+}> = ({ concept, compact = false, forceDark = false }) => {
   const [open, setOpen] = useState(false);
   const [copiedMode, setCopiedMode] = useState<string | null>(null);
   const meta = DESIGN_SYSTEMS[concept];
-  const isDark = concept === 'savunma';
+  const isDark = forceDark || concept === 'savunma';
 
   const copyPayload = async (mode: 'all' | 'md' | 'css') => {
     const content =

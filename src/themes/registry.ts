@@ -6,8 +6,10 @@ import ekonomiMd from '@design-systems/03-ekonomi-terminal.md?raw';
 import ekonomiCss from '@design-systems/ekonomi.css?raw';
 import saglikMd from '@design-systems/04-saglik-klinik.md?raw';
 import saglikCss from '@design-systems/saglik.css?raw';
+import yorungeMd from '@design-systems/05-yorunge-editorial.md?raw';
+import yorungeCss from '@design-systems/yorunge.css?raw';
 
-export type ConceptId = 'kurumsal' | 'savunma' | 'ekonomi' | 'saglik';
+export type ConceptId = 'kurumsal' | 'savunma' | 'ekonomi' | 'saglik' | 'yorunge';
 
 export interface DesignSystemMeta {
   id: ConceptId;
@@ -110,6 +112,27 @@ export const DESIGN_SYSTEMS: Record<ConceptId, DesignSystemMeta> = {
       { label: 'Mercan', hex: '#E11D48' },
     ],
   },
+  yorunge: {
+    id: 'yorunge',
+    code: '05',
+    name: 'YÖRÜNGE',
+    shortName: 'Yörünge',
+    subtitle: 'Scrollytelling Editorial',
+    radiusLabel: 'Kutusuz 3 perdeli editoryal akış',
+    fontLabel: 'Plus Jakarta Sans (300/500) + Instrument Serif + JetBrains Mono',
+    layoutLabel: 'Koyu Uzay -> Sıcak Parşömen -> Gece Yörüngesi (6 Sahne)',
+    mdFilename: '05-yorunge-editorial.md',
+    cssFilename: 'yorunge.css',
+    markdown: yorungeMd,
+    css: yorungeCss,
+    swatches: [
+      { label: 'Uzay', hex: '#08090C' },
+      { label: 'Ufuk', hex: '#1E3A5F' },
+      { label: 'Parşömen', hex: '#F4F0E8' },
+      { label: 'Mürekkep', hex: '#161615' },
+      { label: 'Taş', hex: '#78736A' },
+    ],
+  },
 };
 
 export const CONCEPT_LIST: DesignSystemMeta[] = [
@@ -117,4 +140,5 @@ export const CONCEPT_LIST: DesignSystemMeta[] = [
   DESIGN_SYSTEMS.savunma,
   DESIGN_SYSTEMS.ekonomi,
   DESIGN_SYSTEMS.saglik,
+  DESIGN_SYSTEMS.yorunge,
 ];

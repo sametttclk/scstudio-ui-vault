@@ -3,6 +3,7 @@
 @import "../design-systems/savunma.css";
 @import "../design-systems/ekonomi.css";
 @import "../design-systems/saglik.css";
+@import "../design-systems/yorunge.css";
 
 *,
 *::before,
@@ -34,6 +35,10 @@ body {
 .font-mono-ds {
   font-family: var(--ds-font-mono, "JetBrains Mono", monospace);
   font-variant-numeric: tabular-nums;
+}
+
+.font-serif-ds {
+  font-family: var(--ds-font-serif, "Instrument Serif", Georgia, serif);
 }
 
 .display-headline {

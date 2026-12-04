@@ -6,7 +6,7 @@
 [![Vite](https://img.shields.io/badge/Vite-8.x-1D1D1F?style=flat-square&logo=vite&logoColor=FFC107)](https://vite.dev/)
 [![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-Live-0F766E?style=flat-square&logo=githubpages&logoColor=FFFFFF)](https://sametttclk.github.io/scstudio-ui-vault/)
 
-Gelecekteki web projelerinde referans şablon ve taşınabilir **Design Tokens** kütüphanesi olarak kullanılmak üzere geliştirilmiş, dört farklı sektörel tasarım karakterini tek çatı altında sergileyen çok konseptli UI vitrini.
+Gelecekteki web projelerinde referans şablon ve taşınabilir **Design Tokens** kütüphanesi olarak kullanılmak üzere geliştirilmiş, beş farklı sektörel tasarım karakterini tek çatı altında sergileyen çok konseptli UI vitrini.
 
 **Canlı Demo:** [https://sametttclk.github.io/scstudio-ui-vault/](https://sametttclk.github.io/scstudio-ui-vault/)
 
@@ -22,7 +22,7 @@ Modern yapay zeka kodlama ajanlarının (**Antigravity**, **Claude Code**, **Ope
 
 ---
 
-## 4 Ana Tasarım Sistemi
+## 5 Ana Tasarım Sistemi
 
 | Kod & Konsept | Tasarım Atmosferi | Renk Paleti (Hex) | Font Eşleşmesi | Taşınabilir Dosyalar |
 | :--- | :--- | :--- | :--- | :--- |
@@ -30,6 +30,7 @@ Modern yapay zeka kodlama ajanlarının (**Antigravity**, **Claude Code**, **Ope
 | **02 Savunma Sanayi (Tactical)** | **Titanium Dark Telemetry**, C4ISR komuta telemetrisi & CAD tolerans tezgahı | Zemin `#000000` · Panel `#141416` · Yüzey `#1C1C1F` · Amber `#E58517` · Sinyal `#2DD4BF` | `Space Grotesk` + `JetBrains Mono` (`tabular-nums`) | `design-systems/02-savunma-taktik.md`<br>`design-systems/savunma.css` |
 | **03 Ekonomi & Finans (Terminal)** | **Quantitative Terminal** akıcı piyasa çalışma alanı & OHLC mum grafiği | Kanal `#F5F5F7` · Panel `#FFFFFF` · Mürekkep `#1D1D1F` · Alış `#089981` · Satış `#F23645` · Vurgu `#0071E3` | `Inter` + `IBM Plex Mono` (`tabular-nums`) | `design-systems/03-ekonomi-terminal.md`<br>`design-systems/ekonomi.css` |
 | **04 Sağlık & Klinik (Biometric)** | **Biometric Clinical** dingin porselen izlem & laboratuvar referans bantları | Zemin `#F6F9F8` · Aktif `#FFFFFF` · Arduvaz `#1E293B` · Adaçayı `#0F766E` · Mercan `#E11D48` | `Inter` + `JetBrains Mono` (`tabular-nums`) | `design-systems/04-saglik-klinik.md`<br>`design-systems/saglik.css` |
+| **05 · Yörünge (Scrollytelling Editorial)** | 3 perdeli renk akışı (`Koyu Uzay -> Sıcak Parşömen -> Gece`), kaydırmaya duyarlı 6 sahne | Uzay `#08090C` · Ufuk `#1E3A5F` · Parşömen `#F4F0E8` · Mürekkep `#161615` · Taş `#78736A` | `Plus Jakarta Sans (300/500)` + `Instrument Serif` + `JetBrains Mono` | `design-systems/05-yorunge-editorial.md`<br>`design-systems/yorunge.css` |
 
 ## 🖼️ Canlı Konsept Önizlemeleri (Showcase Previews)
 
@@ -56,7 +57,9 @@ scstudio-ui-vault/
 │   ├── 03-ekonomi-terminal.md
 │   ├── ekonomi.css
 │   ├── 04-saglik-klinik.md
-│   └── saglik.css
+│   ├── saglik.css
+│   ├── 05-yorunge-editorial.md
+│   └── yorunge.css
 ├── docs/
 │   └── screenshots/                    # 4 konseptin vitrin ekran görüntüleri
 │       ├── 01-kurumsal.png
@@ -64,11 +67,12 @@ scstudio-ui-vault/
 │       ├── 03-ekonomi.png
 │       └── 04-saglik.png
 ├── src/
-│   ├── pages/                          # 4 sektörel vitrin sayfası
+│   ├── pages/                          # 5 sektörel vitrin sayfası
 │   │   ├── KurumsalPage.tsx
 │   │   ├── SavunmaPage.tsx
 │   │   ├── EkonomiPage.tsx
-│   │   └── SaglikPage.tsx
+│   │   ├── SaglikPage.tsx
+│   │   └── StudyoPage.tsx
 │   ├── themes/                         # Tema kayıt defteri (?raw) ve ortak UI bileşenleri
 │   │   ├── registry.ts
 │   │   └── primitives.tsx
